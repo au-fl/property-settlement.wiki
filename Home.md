@@ -16,3 +16,4 @@ and articles:
 
 [Wade, John --- "Representing Clients Effectively at Negotiation, Mediation and Conciliation in Family Disputes" [2004] ALRS 5](http://www.austlii.edu.au/cgi-bin/sinodisp/au/journals/ALRS/2004/5.html)
 
+For more, see [more useful references](https://github.com/au-fl/property-settlement/wiki/More-useful-references)
