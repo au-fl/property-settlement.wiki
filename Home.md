@@ -1,4 +1,4 @@
-Some useful resources if you are trying to understand how property settlement judgements are made/negotiated:
+Some useful resources if you are trying to understand how property settlement judgements are made/negotiated under Australian Family Law:
 
 Some key judgements:
 
